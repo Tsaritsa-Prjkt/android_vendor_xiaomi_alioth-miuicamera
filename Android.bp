@@ -242,7 +242,7 @@ cc_prebuilt_library_shared {
                 "audioflinger-aidl-cpp",
                 "audiopolicy-aidl-cpp",
                 "audioclient-types-aidl-cpp",
-                "libaudiofoundation",
+                "libaudiofoundation_system",
                 "libc++",
                 "libc",
                 "libm",
